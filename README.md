@@ -1,4 +1,4 @@
-# AMM Meme Perp
+# Asymmetric Perpetuals contracts
 
 On-chain smart contracts for a derivative exchange designed specifically for low-liquidity and asymmetric assets (memecoins) that enables shorting functionality.
 
