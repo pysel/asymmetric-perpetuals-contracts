@@ -6,10 +6,10 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-market = "Hr2Ee9vTUfcozUdwPzF4z8TWxCybGNCunncN3WoifKQR"
+market = "72FKko7cnjGWmCDDnRk3rcw3e47nurtwdmng3oeWbJ5s"
 
 [programs.devnet]
-market = "Hr2Ee9vTUfcozUdwPzF4z8TWxCybGNCunncN3WoifKQR"
+market = "72FKko7cnjGWmCDDnRk3rcw3e47nurtwdmng3oeWbJ5s"
 
 [registry]
 url = "https://api.apr.dev"

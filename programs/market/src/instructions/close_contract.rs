@@ -70,7 +70,7 @@ impl CloseContract<'_> {
         
         // get bump for CPI with signer
         let market_bump = ctx.bumps.market;
-        // let market_key = market.key();
+        let market_key = market.key();
         let coin_mint_key = coin_mint.key();
         let pc_mint_key = pc_mint.key();
 
